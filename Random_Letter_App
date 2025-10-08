@@ -1,0 +1,25 @@
+package myMain;
+import java.util.Scanner;
+	public class MainClass {
+		static Scanner userinput = new Scanner(System.in);
+		public static void main(String[] args){
+			String characters = "abcdefghijklmnopqrstuvwxyz";
+			StringBuilder randomString = new StringBuilder(10);
+			
+			for (int i =0; i < 10; i++) {
+				int randomIndex = (int) (Math.random()*characters.length());
+				randomString.append(characters.charAt(randomIndex));
+			}
+			
+			System.out.println(randomString);
+
+			for (int i = 0; i < 20; i++) {
+				int randomLetterReplace = (int) (Math.random()*randomString.length());
+				int randomLetterAdd = (int) (Math.random()*characters.length());
+				randomString.setCharAt(randomLetterReplace, characters.charAt(randomLetterAdd));
+				System.out.println(randomString);
+			}
+			}
+
+		} 
+ 
